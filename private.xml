@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/web/manageOrders.jsp</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/web/superadminDashboard.jsp</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/Servlet/OrderServlet.java</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/model/Order.java</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/DAO/OrderDAO.java</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/web/manageProduct.jsp</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/model/OrderItem.java</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/DAO/OrderItemDAO.java</file>
+            <file>file:/C:/Users/MANJIRI/Documents/NetBeansProjects/Innventory_management_system/src/java/com/mypackage/DAO/ProductDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
